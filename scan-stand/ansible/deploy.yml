@@ -1,0 +1,29 @@
+- name: Deploy configs to available hosts
+  hosts: scan_targets
+  become: true
+  serial: 1
+  vars:
+    configs_path: "{{ playbook_dir }}/../configs"
+  tasks:
+    - name: Assign config index by host order
+      set_fact:
+        config_index: "{{ ansible_play_hosts_all.index(inventory_hostname) + 1 }}"
+
+    - name: Build config path
+      set_fact:
+        config_path: "{{ configs_path }}/config_{{ config_index }}"
+
+    - name: Check if local config exists
+      stat:
+        path: "{{ config_path }}/docker-compose.yml"
+      delegate_to: localhost
+      run_once: true
+      become: false
+      register: config_file
+
+    - name: Deploy config if it exists
+      include_role:
+        name: deploy_config
+      vars:
+        selected_config_path: "{{ config_path }}"
+      when: config_file.stat.exists

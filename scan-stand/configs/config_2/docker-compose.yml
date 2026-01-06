@@ -1,0 +1,43 @@
+services:
+  mongodb:
+    image: mongo:6
+    container_name: mongodb
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: demo
+      MONGO_INITDB_ROOT_PASSWORD: "dummy_mongodb_password_123"
+    ports:
+      - "27017:27017"
+
+  ftp:
+    image: stilliard/pure-ftpd:hardened
+    container_name: ftp
+    restart: unless-stopped
+    environment:
+      FTP_USER_NAME: demo
+      FTP_USER_PASS: "dummy_ftp_password_123"
+      FTP_USER_HOME: /home/demo
+    ports:
+      - "2121:21"
+
+  json-rpc:
+    image: alpine:latest
+    container_name: json_rpc
+    command: |
+      sh -c "while true; do echo '{\"jsonrpc\": \"2.0\", \"result\": \"pong\", \"id\": 1}' | nc -l -p 50443; done"
+    ports:
+      - "50443:50443"
+
+  dns-over-tcp:
+    image: alpine:latest
+    container_name: dns_tcp
+    command: sh -c "while true; do echo -n 'FAKEDNS' | nc -lk -p 53000 -v; done"
+    ports:
+      - "53000:53000"
+
+  echo-tcp:
+    image: alpine:latest
+    container_name: echo_tcp_2
+    command: sh -c "while true; do nc -lk -p 50777 -e /bin/cat; done"
+    ports:
+      - "50777:50777"

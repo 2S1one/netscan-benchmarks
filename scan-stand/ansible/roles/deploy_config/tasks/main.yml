@@ -1,0 +1,25 @@
+- name: Upload docker-compose.yml
+  copy:
+    src: "{{ selected_config_path }}/docker-compose.yml"
+    dest: /opt/docker-compose.yml
+    mode: '0644'
+
+- name: Copy extra files if present
+  copy:
+    src: "{{ selected_config_path }}/"
+    dest: /opt/
+    mode: '0755'
+    exclude: docker-compose.yml
+
+- name: Start services
+  shell: docker compose -f /opt/docker-compose.yml up -d
+  args:
+    chdir: /opt
+
+- name: Add cron job to restart all containers every 6 hours
+  cron:
+    name: "Restart all Docker containers"
+    job: "docker restart $(docker ps -q)"
+    minute: "0"
+    hour: "*/6"
+    user: root

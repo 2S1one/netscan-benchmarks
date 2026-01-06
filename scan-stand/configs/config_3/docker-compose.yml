@@ -1,0 +1,52 @@
+version: "3.9"
+
+services:
+  mariadb:
+    image: mariadb:11
+    container_name: mariadb
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: "dummy_mariadb_password_123"
+    ports:
+      - "3306:3306"
+
+  smtp:
+    image: mailhog/mailhog
+    container_name: smtp
+    restart: unless-stopped
+    ports:
+      - "40999:1025"  # Mailhog SMTP
+      - "40998:8025"  # Mailhog Web UI (optional)
+
+  grpc-mock:
+    image: alpine:latest
+    container_name: grpc_mock
+    command: |
+      sh -c "while true; do echo -n 'gRPC\x00\x00\x00\x00' | nc -lk -p 43210; done"
+    ports:
+      - "43210:43210"
+
+  http-index:
+    image: halverneus/static-file-server
+    container_name: http_index
+    restart: unless-stopped
+    environment:
+      PORT: 44888
+    ports:
+      - "44888:44888"
+
+  ftp-sim:
+    image: python:3.11-slim
+    container_name: ftp_sim
+    working_dir: /srv
+    command: python -m http.server 49222
+    ports:
+      - "49222:49222"
+
+  echo-tcp:
+    image: alpine:latest
+    container_name: echo_tcp_3
+    command: |
+      sh -c "while true; do nc -lk -p 58777 -e /bin/cat; done"
+    ports:
+      - "58777:58777"

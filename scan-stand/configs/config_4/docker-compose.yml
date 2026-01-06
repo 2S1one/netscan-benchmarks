@@ -1,0 +1,47 @@
+version: "3.9"
+
+services:
+  mysql:
+    image: mysql:8
+    container_name: mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: "dummy_mysql_password_123"
+    ports:
+      - "33060:3306"
+
+  openldap:
+    image: osixia/openldap:1.5.0
+    container_name: openldap
+    restart: unless-stopped
+    environment:
+      LDAP_ORGANISATION: "Demo Org"
+      LDAP_DOMAIN: "demo.local"
+      LDAP_ADMIN_PASSWORD: "dummy_ldap_password_123"
+    ports:
+      - "43890:389"
+
+  smb-mock:
+    image: alpine:latest
+    container_name: smb_mock
+    command: |
+      sh -c "while true; do echo -n 'SMB_HEADER' | nc -lk -p 44500; done"
+    ports:
+      - "44500:44500"
+
+  nats:
+    image: nats:2
+    container_name: nats
+    restart: unless-stopped
+    ports:
+      - "44222:4222"
+
+  socks5:
+    image: serjs/go-socks5-proxy
+    container_name: socks5
+    restart: unless-stopped
+    environment:
+      PROXY_USER: "demo"
+      PROXY_PASSWORD: "demo"
+    ports:
+      - "45555:1080"

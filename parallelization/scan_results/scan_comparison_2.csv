@@ -1,0 +1,361 @@
+RUNID,PROC_ID,tool,estimated_time,cmd,ports_number
+1,1,nmap,58.66,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",10
+1,2,nmap,58.66,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",11
+2,1,masscan,71.18,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+2,2,masscan,71.18,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+3,1,nmap,58.63,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",9
+3,2,nmap,58.64,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",10
+4,1,masscan,71.41,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+4,2,masscan,71.41,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+5,1,nmap,58.66,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",8
+5,2,nmap,58.77,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",12
+6,1,masscan,71.17,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+6,2,masscan,71.17,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+7,1,nmap,58.62,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",9
+7,2,nmap,58.64,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",12
+8,1,masscan,71.42,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+8,2,masscan,71.43,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",11
+9,1,nmap,58.61,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",7
+9,2,nmap,58.65,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",10
+10,1,masscan,71.43,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",9
+10,2,masscan,71.43,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+11,1,nmap,58.65,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",10
+11,2,nmap,58.65,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",11
+12,1,masscan,71.18,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+12,2,masscan,71.18,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",11
+13,1,nmap,58.65,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",9
+13,2,nmap,58.65,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",12
+14,1,masscan,71.42,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+14,2,masscan,71.42,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+15,1,nmap,58.68,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",9
+15,2,nmap,58.68,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",11
+16,1,masscan,71.42,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+16,2,masscan,71.42,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+17,1,nmap,58.62,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",8
+17,2,nmap,58.69,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",11
+18,1,masscan,71.2,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+18,2,masscan,71.2,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",11
+19,1,nmap,58.76,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",9
+19,2,nmap,58.76,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",11
+20,1,masscan,65.17,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+20,2,masscan,65.17,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+21,1,nmap,58.63,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",8
+21,2,nmap,58.63,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",12
+22,1,masscan,63.17,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+22,2,masscan,63.17,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+23,1,nmap,58.65,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",10
+23,2,nmap,58.65,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",10
+24,1,masscan,71.67,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+24,2,masscan,71.68,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",11
+25,1,nmap,58.66,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",10
+25,2,nmap,58.66,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",10
+26,1,masscan,71.16,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+26,2,masscan,71.16,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",11
+27,1,nmap,58.62,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",10
+27,2,nmap,58.62,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",11
+28,1,masscan,71.42,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+28,2,masscan,71.42,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+29,1,nmap,58.68,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",8
+29,2,nmap,58.69,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",12
+30,1,masscan,71.42,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+30,2,masscan,71.43,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+31,1,nmap,58.6,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",9
+31,2,nmap,58.66,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",11
+32,1,masscan,71.18,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+32,2,masscan,71.17,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+33,1,nmap,58.64,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",9
+33,2,nmap,58.64,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",12
+34,1,masscan,71.44,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",9
+34,2,masscan,71.44,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+35,1,nmap,58.64,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",10
+35,2,nmap,58.64,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",10
+36,1,masscan,71.41,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+36,2,masscan,71.42,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+37,1,nmap,58.62,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",8
+37,2,nmap,58.62,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",12
+38,1,masscan,71.42,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+38,2,masscan,71.42,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+39,1,nmap,58.68,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",10
+39,2,nmap,58.68,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",11
+40,1,masscan,71.18,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+40,2,masscan,71.18,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+41,1,nmap,58.64,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",10
+41,2,nmap,58.64,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",12
+42,1,masscan,71.45,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+42,2,masscan,71.45,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+43,1,nmap,58.64,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",10
+43,2,nmap,58.64,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",12
+44,1,masscan,71.42,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+44,2,masscan,71.42,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",11
+45,1,nmap,58.61,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",9
+45,2,nmap,58.66,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",11
+46,1,masscan,71.19,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+46,2,masscan,71.19,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",11
+47,1,nmap,58.65,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",10
+47,2,nmap,58.71,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",12
+48,1,masscan,71.46,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",9
+48,2,masscan,71.46,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+49,1,nmap,58.69,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",10
+49,2,nmap,58.69,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",12
+50,1,masscan,71.18,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+50,2,masscan,71.18,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+51,1,nmap,58.65,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",9
+51,2,nmap,58.66,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",11
+52,1,masscan,64.17,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+52,2,masscan,64.17,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+53,1,nmap,58.64,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",10
+53,2,nmap,58.69,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",10
+54,1,masscan,71.42,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+54,2,masscan,71.42,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+55,1,nmap,58.68,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",10
+55,2,nmap,58.68,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",11
+56,1,masscan,71.42,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+56,2,masscan,71.42,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",11
+57,1,nmap,58.63,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",9
+57,2,nmap,58.75,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",11
+58,1,masscan,71.17,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+58,2,masscan,71.17,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+59,1,nmap,58.59,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",9
+59,2,nmap,58.61,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 4500 --max-rate 4500 --max-retries 1 --max-rtt-timeout 1500ms",12
+60,1,masscan,71.45,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 2200 --wait 0 --retries 0",10
+60,2,masscan,71.45,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 2200 --wait 0 --retries 0",12
+61,1,nmap,71.21,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+61,2,nmap,71.23,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",11
+62,1,masscan,88.7,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+62,2,masscan,88.7,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",11
+63,1,nmap,71.21,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+63,2,nmap,71.24,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",12
+64,1,masscan,81.17,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+64,2,masscan,81.17,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+65,1,nmap,71.21,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+65,2,nmap,71.21,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",11
+66,1,masscan,88.43,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+66,2,masscan,88.44,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+67,1,nmap,71.26,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+67,2,nmap,71.27,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",11
+68,1,masscan,88.69,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+68,2,masscan,88.69,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+69,1,nmap,71.24,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+69,2,nmap,71.24,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+70,1,masscan,88.92,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+70,2,masscan,88.92,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+71,1,nmap,71.21,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",8
+71,2,nmap,71.25,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",12
+72,1,masscan,88.69,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",9
+72,2,masscan,88.69,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+73,1,nmap,71.24,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+73,2,nmap,71.25,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",12
+74,1,masscan,88.66,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+74,2,masscan,88.67,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",11
+75,1,nmap,71.24,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+75,2,nmap,71.24,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",12
+76,1,masscan,78.67,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+76,2,masscan,78.67,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+77,1,nmap,71.23,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+77,2,nmap,71.24,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",12
+78,1,masscan,88.93,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+78,2,masscan,88.93,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+79,1,nmap,71.33,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+79,2,nmap,71.33,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",12
+80,1,masscan,88.68,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+80,2,masscan,88.68,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+81,1,nmap,71.22,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",9
+81,2,nmap,71.22,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",12
+82,1,masscan,88.68,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+82,2,masscan,88.68,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",11
+83,1,nmap,71.23,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+83,2,nmap,71.24,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",11
+84,1,masscan,80.17,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",9
+84,2,masscan,80.17,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+85,1,nmap,71.37,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+85,2,nmap,71.37,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",12
+86,1,masscan,80.7,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",9
+86,2,masscan,80.7,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+87,1,nmap,71.24,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+87,2,nmap,71.24,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",11
+88,1,masscan,88.42,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+88,2,masscan,88.42,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+89,1,nmap,71.2,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+89,2,nmap,71.21,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",11
+90,1,masscan,78.91,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+90,2,masscan,78.92,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+91,1,nmap,71.32,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",9
+91,2,nmap,71.32,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+92,1,masscan,88.43,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",9
+92,2,masscan,88.43,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+93,1,nmap,71.23,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+93,2,nmap,71.24,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",12
+94,1,masscan,88.67,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+94,2,masscan,88.67,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+95,1,nmap,71.22,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+95,2,nmap,71.41,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",11
+96,1,masscan,88.67,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",9
+96,2,masscan,88.67,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+97,1,nmap,71.22,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",9
+97,2,nmap,71.23,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",12
+98,1,masscan,88.67,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+98,2,masscan,88.67,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+99,1,nmap,71.28,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",9
+99,2,nmap,71.43,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",12
+100,1,masscan,88.67,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",9
+100,2,masscan,88.67,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+101,1,nmap,71.21,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+101,2,nmap,71.23,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",12
+102,1,masscan,88.67,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+102,2,masscan,88.68,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+103,1,nmap,71.37,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",8
+103,2,nmap,71.37,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",12
+104,1,masscan,79.42,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+104,2,masscan,79.42,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+105,1,nmap,71.28,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+105,2,nmap,71.28,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",12
+106,1,masscan,88.93,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+106,2,masscan,88.93,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+107,1,nmap,71.23,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+107,2,nmap,71.34,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",12
+108,1,masscan,88.68,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+108,2,masscan,88.68,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+109,1,nmap,71.24,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+109,2,nmap,71.24,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",11
+110,1,masscan,88.93,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+110,2,masscan,88.93,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+111,1,nmap,71.36,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+111,2,nmap,71.36,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",12
+112,1,masscan,88.69,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+112,2,masscan,88.69,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+113,1,nmap,71.23,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",8
+113,2,nmap,71.23,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",12
+114,1,masscan,78.92,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+114,2,masscan,78.92,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+115,1,nmap,71.22,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+115,2,nmap,71.22,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",12
+116,1,masscan,88.43,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+116,2,masscan,88.43,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+117,1,nmap,71.23,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+117,2,nmap,71.25,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",12
+118,1,masscan,81.43,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+118,2,masscan,81.43,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+119,1,nmap,71.2,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",10
+119,2,nmap,71.23,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 3700 --max-rate 3700 --max-retries 1 --max-rtt-timeout 1500ms",12
+120,1,masscan,89.18,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1700 --wait 0 --retries 0",10
+120,2,masscan,89.17,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1700 --wait 0 --retries 0",12
+121,1,nmap,90.67,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+121,2,nmap,90.8,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+122,1,masscan,120.19,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+122,2,masscan,120.19,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+123,1,nmap,90.64,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",9
+123,2,nmap,90.64,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+124,1,masscan,111.93,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+124,2,masscan,111.94,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+125,1,nmap,90.63,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+125,2,nmap,90.64,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+126,1,masscan,120.71,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+126,2,masscan,120.71,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+127,1,nmap,90.63,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+127,2,nmap,90.64,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+128,1,masscan,113.7,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+128,2,masscan,113.7,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+129,1,nmap,90.64,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+129,2,nmap,90.66,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+130,1,masscan,120.19,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+130,2,masscan,120.18,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+131,1,nmap,90.64,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+131,2,nmap,90.65,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+132,1,masscan,120.19,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+132,2,masscan,120.19,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+133,1,nmap,90.68,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+133,2,nmap,90.68,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+134,1,masscan,120.42,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+134,2,masscan,120.42,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+135,1,nmap,90.65,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+135,2,nmap,90.78,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+136,1,masscan,120.18,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+136,2,masscan,120.18,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+137,1,nmap,90.64,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+137,2,nmap,90.65,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+138,1,masscan,120.45,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+138,2,masscan,120.45,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+139,1,nmap,90.63,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+139,2,nmap,90.64,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+140,1,masscan,121.18,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+140,2,masscan,121.18,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+141,1,nmap,90.81,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+141,2,nmap,90.81,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+142,1,masscan,120.18,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+142,2,masscan,120.18,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+143,1,nmap,90.72,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+143,2,nmap,90.72,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+144,1,masscan,120.43,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+144,2,masscan,120.43,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+145,1,nmap,90.74,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+145,2,nmap,90.81,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+146,1,masscan,110.68,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+146,2,masscan,110.68,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",9
+147,1,nmap,90.64,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+147,2,nmap,90.65,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+148,1,masscan,120.69,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+148,2,masscan,120.69,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+149,1,nmap,90.65,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+149,2,nmap,90.65,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+150,1,masscan,120.44,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+150,2,masscan,120.44,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+151,1,nmap,90.67,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+151,2,nmap,90.67,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+152,1,masscan,120.43,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+152,2,masscan,120.43,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+153,1,nmap,90.66,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+153,2,nmap,90.67,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+154,1,masscan,120.2,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+154,2,masscan,120.2,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+155,1,nmap,90.66,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+155,2,nmap,90.67,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+156,1,masscan,121.43,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+156,2,masscan,121.43,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+157,1,nmap,90.66,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+157,2,nmap,90.73,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+158,1,masscan,120.18,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+158,2,masscan,120.18,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+159,1,nmap,90.65,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+159,2,nmap,90.65,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+160,1,masscan,120.43,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+160,2,masscan,120.44,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+161,1,nmap,90.69,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+161,2,nmap,90.7,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+162,1,masscan,120.18,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+162,2,masscan,120.18,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+163,1,nmap,90.68,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+163,2,nmap,90.68,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+164,1,masscan,113.67,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+164,2,masscan,113.67,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+165,1,nmap,90.73,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+165,2,nmap,90.73,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+166,1,masscan,119.95,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+166,2,masscan,119.95,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+167,1,nmap,90.63,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+167,2,nmap,90.72,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+168,1,masscan,120.2,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+168,2,masscan,120.2,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+169,1,nmap,90.66,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",9
+169,2,nmap,90.66,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+170,1,masscan,121.45,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+170,2,masscan,121.45,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+171,1,nmap,90.67,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+171,2,nmap,90.67,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+172,1,masscan,120.18,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+172,2,masscan,121.18,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+173,1,nmap,90.74,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+173,2,nmap,90.74,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+174,1,masscan,110.17,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+174,2,masscan,110.17,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+175,1,nmap,90.64,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+175,2,nmap,90.73,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",11
+176,1,masscan,120.43,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+176,2,masscan,120.43,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+177,1,nmap,90.63,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+177,2,nmap,90.71,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",12
+178,1,masscan,112.43,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+178,2,masscan,112.43,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
+179,1,nmap,90.63,"nmap --exclude-ports 22 -p- 138.197.134.30 68.183.199.208 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",10
+179,2,nmap,90.67,"nmap --exclude-ports 22 -p- 165.227.35.55 147.182.153.178 --open -Pn -n --min-rate 2900 --max-rate 2900 --max-retries 1 --max-rtt-timeout 1500ms",11
+180,1,masscan,120.18,"masscan -p 1-21,23-65535 138.197.134.30 68.183.199.208 --rate 1200 --wait 0 --retries 0",10
+180,2,masscan,121.18,"masscan -p 1-21,23-65535 165.227.35.55 147.182.153.178 --rate 1200 --wait 0 --retries 0",12
